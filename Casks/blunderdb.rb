@@ -1,6 +1,6 @@
 cask "blunderdb" do
-  version "0.65.1"
-  sha256 "b87d3ca29e16503a516b3654df6a63b6935e91f7fa5220143bc65d759e0f72ed"
+  version "0.65.2"
+  sha256 "de4b80c393c0716b73dcf504c883cf1d58d7a2d453f82663f9cc264ad275d897"
 
   url "https://github.com/kevung/blunderDB/releases/download/#{version}/blunderDB-macos-#{version}.zip"
   name "blunderDB"
