@@ -96,7 +96,7 @@ def parse_bump_output(output):
 
 
 def main():
-    output = run(["brew", "bump", "--tap", TAP])
+    output = run(["brew", "bump", "--casks", "--tap", TAP])
     output = ANSI_ESCAPE.sub("", output)
 
     print("\n=== Parsed versions ===")
