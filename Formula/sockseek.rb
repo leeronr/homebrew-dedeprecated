@@ -1,8 +1,8 @@
 class Sockseek < Formula
   desc "Soulseek client and downloader with a daemon and web UI"
   homepage "https://github.com/fiso64/sockseek"
-  url "https://github.com/fiso64/sockseek/releases/download/v4.0.0-beta.7/sockseek_4.0.0-beta.7_osx-arm64.tar.gz"
-  sha256 "53389492bb6355110e085dcd3b4ac3eb4f917d47c2e47423383168c8a4ad668c"
+  url "https://github.com/fiso64/sockseek/releases/download/v4.0.0-beta.9/sockseek_4.0.0-beta.9_osx-arm64.tar.gz"
+  sha256 "b22ee56fc01b01991da80ddcc9789f9c14d94f76a1108b2a199d7069038b452a"
   license "AGPL-3.0-only"
 
   livecheck do
