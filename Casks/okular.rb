@@ -1,14 +1,14 @@
 cask "okular" do
   arch arm: "arm64", intel: "x86_64"
 
-  sha256 arm:   "8673973f14d168eddf24a03d84ad027ad95fcd36e3ac70f238e8c40141311dcb",
-         intel: "849b5d569e23d7b10546d91486f9eda85e2fcb33e78d92406dc6778a8840d814"
+  sha256 arm:   "ed70481e8113db73df3321ce276c38981547c4cb4b429d5a57025cc3d74f0a70",
+         intel: "80109878f9b22bf07f0b0a45aae0f38d153b5579874c25db160fb708aec200b4"
 
   on_arm do
-    version "26.12,8353"
+    version "26.12,8376"
   end
   on_intel do
-    version "26.12,8353"
+    version "26.12,8376"
   end
 
   url "https://cdn.kde.org/ci-builds/graphics/okular/release-#{version.csv.first}/macos-#{arch}/okular-release_#{version.csv.first}-#{version.csv.second}-macos-clang-#{arch}.dmg"
