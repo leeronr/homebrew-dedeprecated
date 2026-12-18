@@ -1,6 +1,6 @@
 cask "ankigammon" do
-  version "1.20.1"
-  sha256 "663f7a9a3afacdcbf5a5076a98ebc697a6ddab639b1e497237570d8dfc8cb103"
+  version "1.21.0"
+  sha256 "ff874431edddff9113c2fe018a0b91816dced8bc698be941f1328cf81ede27d3"
 
   url "https://github.com/Deinonychus999/AnkiGammon/releases/download/v#{version}/AnkiGammon-macOS.dmg"
   name "AnkiGammon"
